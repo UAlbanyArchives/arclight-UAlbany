@@ -58,7 +58,7 @@
         // Temporarily exclude the high-volume automated fingerprint observed Nov-Dec 2026.
         var suspectedAutomation =
           /X11; Linux x86_64/.test(ua) &&
-          /Chrome\/158\.0\.0\.0/.test(ua);
+          /Chrome\//.test(ua);
 
         if (suspectedAutomation) {
           return;
